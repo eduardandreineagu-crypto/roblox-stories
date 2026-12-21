@@ -1,24 +1,29 @@
 # Roblox Stories — In This Town
 
-A vertical 9:16 Roblox-style mystery short: **“In This Town… Nobody Has a Shadow.”**
+An original vertical Roblox-style mystery short: **“In This Town… Nobody Has a Shadow.”**
 
-## Video
-- File: `videos/in-this-town-nobody-has-a-shadow.mp4`
-- Runtime: about 35 seconds
-- Format: MP4 (H.264 video + AAC narration), 720 × 1280
-- Built as a fast-hook, escalating-mystery short with a final reveal.
+## Project files
+- Story, voiceover and shot list: [story/voiceover-and-shotlist.md](story/voiceover-and-shotlist.md)
+- Reproducible video generator: [tools/make_video.py](tools/make_video.py)
 
-## Story hook
-A new arrival discovers that nobody in town has a shadow. The neighbors warn them away from the clock tower. At midnight, the truth comes out: the narrator is not the new kid — they are the one who left the shadows behind.
-
-## Rebuild
-The Python generator is in `tools/make_video.py`. It uses Pillow, NumPy, FFmpeg, and espeak. Run:
+## Render the MP4
+The generator requires Python 3, Pillow, NumPy, FFmpeg/ffprobe and espeak. From the repository root:
 
 ```bash
 python tools/make_video.py
 ```
 
-The generator writes `in-this-town.mp4` beside the script's output directory; update the output path near the top if you want it generated in the repository's `videos/` folder.
+It writes `videos/in-this-town-nobody-has-a-shadow.mp4` (vertical 720 × 1280, H.264/AAC) and temporary render assets under `videos/generated/`.
 
-## Publishing notes
-Use a platform-cleared music track if you add background music. The included narration is generated speech; check the platform's current disclosure and audio rules before publishing. This is an original fictional story, not an official Roblox production.
+**Note:** The MP4 was rendered in the working session, but the available GitHub connector only supports text-file commits and cannot transfer the binary video file. The source and story assets are committed here; run the command above to create the MP4 in your checkout.
+
+## Suggested post
+**Title:** In This Town, Nobody Has a Shadow… (Roblox Story)
+
+**Caption:** I thought the town was hiding a secret. I didn't know I was the secret. 🌑
+
+**Pinned comment:** Would you go inside the clock tower? Part 2?
+
+**Hashtags:** #roblox #robloxstories #robloxstory #shorts #gaming #storytime
+
+Add only music and sound effects you have rights to use. This is an original fictional story, not an official Roblox production.
